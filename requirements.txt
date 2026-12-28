@@ -1,0 +1,8 @@
+# Ügyfél-átvilágítási segédprogram – közvetlen függőségek (Python 3.14)
+streamlit==1.68.0      # felület (helyi, böngészős)
+pymupdf==2.2           # PDF-szöveg koordinátákkal, oldal képpé alakítása a kiemeléshez
+openpyxl==3.1.5        # a nyilvántartás (xlsx) olvasása és írása
+pandas==3.1.2          # táblázatos megjelenítés
+docxtpl==0.20.2        # keretszerződés és adatlap kitöltése sablonból
+holidays==0.110        # magyar ünnepnapok a munkanapszámításhoz
+pytest==9.2.0          # tesztek

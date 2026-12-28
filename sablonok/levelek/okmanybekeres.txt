@@ -1,0 +1,12 @@
+Tárgy: Személyazonosító okmányok másolatának megküldése – {ügyfél}
+---
+Tisztelt Ügyfelünk!
+
+A pénzmosás és a terrorizmus finanszírozása megelőzéséről és megakadályozásáról szóló 2017. évi LIII. törvény alapján kötelesek vagyunk az ügyfél-átvilágítás során rögzített adatokat naprakészen tartani. Nyilvántartásunk szerint az alábbi személyek személyazonosító okmánya lejárt vagy hamarosan lejár, illetve a másolata még nem áll rendelkezésünkre:
+
+{okmánylista}
+
+Kérjük, hogy a személyazonosító igazolvány vagy az útlevél, valamint a lakcímkártya első oldalának másolatát szíveskedjenek megküldeni részünkre.
+
+Köszönettel:
+{feladó}

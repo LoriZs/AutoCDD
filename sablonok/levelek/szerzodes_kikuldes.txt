@@ -1,0 +1,16 @@
+Tárgy: Keretszerződés és ügyfél-átvilágítási adatlap – {ügyfél}
+---
+Tisztelt Ügyfelünk!
+
+Mellékelten megküldjük a keretszerződés és az ügyfél-átvilágítási adatlap tervezetét. Az adatokat a cégkivonat és a tényleges tulajdonosi nyilvántartás alapján előre kitöltöttük. Kérjük, ellenőrizzék az adatokat, eltérés esetén javítsák, a sárgával jelölt mezőket pedig töltsék ki.
+
+Kérjük, hogy a kitöltött és aláírt dokumentumot szíveskedjenek visszaküldeni részünkre.
+[ha: okmánylista]
+
+A pénzmosás és a terrorizmus finanszírozása megelőzéséről és megakadályozásáról szóló 2017. évi LIII. törvény szerinti ügyfél-átvilágításhoz kérjük továbbá az alábbi személyek személyazonosító igazolványának vagy útlevelének, valamint lakcímkártyája első oldalának másolatát:
+
+{okmánylista}
+[/ha]
+
+Köszönettel:
+{feladó}

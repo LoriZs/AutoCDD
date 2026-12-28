@@ -1,0 +1,20 @@
+A levélszövegek – útmutató
+
+A program ezekből a fájlokból készíti az e-mail-tervezeteket (Kommunikáció menüpont, hiánypótlási emlékeztető).
+A fájlok Jegyzettömbbel szerkeszthetők; mentéskor a kódolás maradjon UTF-8.
+
+Felépítés:
+- az első sor: „Tárgy: …”;
+- a második sor: „---”;
+- utána a levél szövege.
+
+Kitöltendő helyek (a program cseréli ki őket):
+- {ügyfél}        az ügyfél (rövidített) neve;
+- {feladó}        a Beállításokban megadott felhasználónév;
+- {okmánylista}   azok a személyek, akiktől okmánymásolatot kérünk (soronként, „- ” jellel);
+- {hiánylista}    az emlékeztetőben a még hiányzó iratok (soronként, „- ” jellel).
+
+Feltételes rész: a „[ha: okmánylista]” és a „[/ha]” sor közötti szöveg csak akkor kerül a levélbe,
+ha van kitől okmánymásolatot kérni.
+
+Ha egy fájlt töröl, a program a következő használatkor a mintából újra létrehozza.

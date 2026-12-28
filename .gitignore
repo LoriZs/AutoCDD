@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Helyi beállítások (fájlhelyek, felhasználónév) – gépenként eltérnek
+beallitasok.json
+
+# Biztonsági mentések és futás közbeni kimenetek
+Mentések/
+kimenet/
+
+# A mérőprogram kimenete (CSV, pontozólap) valódi PDF-ből valós adatot tartalmazhat
+*.csv
+*_pontozolap*.xlsx
+*_szerkezet*.txt
+szerkezet_*.txt
+
+# Office zárolófájlok
+~$*
+
+# Valós ügyféladat soha nem kerülhet a repositoryba.
+# A tesztadatok/ mappa csak szintetikus (kitalált) adatot tartalmaz.
+
+# Fejlesztőeszköz helyi beállításai
+.claude/
+
+# A kockázati tényezők táblázata: a cég példánya a cég belső szabályzatából származó szöveget és a cég
+# nevét tartalmazza, ezért nem kerülhet a nyilvános repositoryba (előállító: szabalyzat/kockazati_tenyezok_keszitese.py)
+szabalyzat/*.xlsx
+
+# A cég saját levélszövegei (a minta: sablonok/levelek)
+/levelek/

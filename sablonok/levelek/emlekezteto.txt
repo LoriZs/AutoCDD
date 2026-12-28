@@ -1,0 +1,12 @@
+Tárgy: Emlékeztető – ügyfél-átvilágítási dokumentumok ({ügyfél})
+---
+Tisztelt Ügyfelünk!
+
+Köszönjük a megküldött dokumentumokat. A pénzmosás és a terrorizmus finanszírozása megelőzéséről és megakadályozásáról szóló 2017. évi LIII. törvény szerinti ügyfél-átvilágítás elvégzéséhez még az alábbiak szükségesek:
+
+{hiánylista}
+
+Kérjük, hogy ezeket szíveskedjenek megküldeni részünkre.
+
+Köszönettel:
+{feladó}

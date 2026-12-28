@@ -1,0 +1,27 @@
+# A program csak ezen a gépen érhető el, és nem küld használati statisztikát
+# (a kész program nem küldhet adatot külső szolgáltatásnak).
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[server]
+address = "localhost"
+port = 8501
+headless = true
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+# Színek (oldalak/_megjelenes.py): kiemelőszín kék, szöveg és keretek a megadott szürkékkel, fehér háttér.
+primaryColor = "#047AFF"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5F4"
+textColor = "#444444"
+borderColor = "#C5C7C5"
+linkColor = "#047AFF"
+# a „rendben” jelzések (pipa, sikeres művelet) zöldje
+greenColor = "#34CA5D"
+# a Nyilvántartás táblázatának (st.dataframe) fejlécszíne egyezzen a többi táblázatéval
+dataframeHeaderTextColor = "#444444"
